@@ -8,9 +8,9 @@ Há dois perfis de usuário:
 - **Cliente:** escolhe um armazém, monta o pedido, vê o total e o tempo estimado de espera e finaliza a compra (o estoque é atualizado).
 
 ## Equipe
-- Nome do integrante 1
-- Nome do integrante 2
-- Nome do integrante 3
+- Alexandre Conde
+- Gabriel Castro
+- Guilherme Magno
 
 ## Requisitos
 - **JDK 17 ou superior** (testado com o JDK 24). Para conferir, digite `java -version` no terminal.
@@ -64,3 +64,10 @@ src/main/resources/estilo.css   Tema visual (cores, botões, tabelas)
 - **`mvn` não é reconhecido:** o Maven não está instalado ou o `C:\maven\bin` não está no `Path`. Feche e abra o terminal depois de configurar.
 - **"Could not find a pom.xml":** o terminal não está na pasta certa. Entre na pasta que contém o `pom.xml`.
 - **Erro de versão do Java:** use o JDK 17 ou superior.
+
+## Login dos Gerentes de armazém e clientes existem
+  Aqui estão os login de acesso dos gerentes e armazéns criados, caso queira inspecionar algo.
+1- Alessandra, ale@gmail.com, 131313
+2- Pedro Girotto, girotto@gmail.com, 121212
+  Foi criado também um cliente pra servir como exemplo.
+1- Abner, abner@gmail.com, 111111
